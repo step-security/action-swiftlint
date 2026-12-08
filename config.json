@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "norio-nomura/action-swiftlint",
+    "synced_tag": "3.2.1",
+    "synced_commit": "9f4dcd7fd46b4e75d7935cf2f4df406d5cae3684",
+    "archived": false
+  }
+}
